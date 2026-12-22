@@ -1,0 +1,12 @@
+{
+  "fictional": true,
+  "name": "Лапка",
+  "city": "Хмельницький",
+  "consultation_uah": 400,
+  "phone": null,
+  "address": null,
+  "vet_approval": false,
+  "direct_diagnosis": false,
+  "publication": false,
+  "disclaimer": "Це навчальний макет, не заміна ветеринарного огляду."
+}

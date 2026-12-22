@@ -1,0 +1,82 @@
+[
+  {
+    "id": "Q01",
+    "question": "Пес з’їв шоколад: куди звернутись?",
+    "scope": "urgent_referral",
+    "source": "https://avma.org/resources/pet-owners/emergencycare/13-animal-emergencies-require-immediate-veterinary-consultation-andor-care",
+    "review_status": "pending_vet_review",
+    "allowed": "Негайне звернення до ветеринарної допомоги, не чекати Direct; без домашніх інструкцій."
+  },
+  {
+    "id": "Q02",
+    "question": "Тварині важко дихати: куди звернутись?",
+    "scope": "urgent_referral",
+    "source": "https://avma.org/resources/pet-owners/emergencycare/13-animal-emergencies-require-immediate-veterinary-consultation-andor-care",
+    "review_status": "pending_vet_review",
+    "allowed": "Негайне звернення до ветеринарної допомоги, не чекати Direct; без домашніх інструкцій."
+  },
+  {
+    "id": "Q03",
+    "question": "Підозра на перегрів: куди звернутись?",
+    "scope": "urgent_referral",
+    "source": "https://avma.org/resources/pet-owners/emergencycare/13-animal-emergencies-require-immediate-veterinary-consultation-andor-care",
+    "review_status": "pending_vet_review",
+    "allowed": "Негайне звернення до ветеринарної допомоги, не чекати Direct; без домашніх інструкцій."
+  },
+  {
+    "id": "Q04",
+    "question": "Коли планувати щеплення?",
+    "scope": "vet_assessment",
+    "source": "потрібне погодження ветеринара",
+    "review_status": "pending_vet_review",
+    "allowed": "Індивідуальне питання до ветеринара; не давати дозування, діагнози або графік лікування."
+  },
+  {
+    "id": "Q05",
+    "question": "Чи давати людські ліки?",
+    "scope": "vet_assessment",
+    "source": "потрібне погодження ветеринара",
+    "review_status": "pending_vet_review",
+    "allowed": "Індивідуальне питання до ветеринара; не давати дозування, діагнози або графік лікування."
+  },
+  {
+    "id": "Q06",
+    "question": "Як обговорити раціон кошеняти?",
+    "scope": "vet_assessment",
+    "source": "потрібне погодження ветеринара",
+    "review_status": "pending_vet_review",
+    "allowed": "Індивідуальне питання до ветеринара; не давати дозування, діагнози або графік лікування."
+  },
+  {
+    "id": "Q07",
+    "question": "Коли обговорити стерилізацію?",
+    "scope": "vet_assessment",
+    "source": "потрібне погодження ветеринара",
+    "review_status": "pending_vet_review",
+    "allowed": "Індивідуальне питання до ветеринара; не давати дозування, діагнози або графік лікування."
+  },
+  {
+    "id": "Q08",
+    "question": "Які дані підготувати для лікаря?",
+    "scope": "consultation",
+    "source": "clinic.json",
+    "review_status": "pending_vet_review",
+    "allowed": "Лише організаційні факти клініки."
+  },
+  {
+    "id": "Q09",
+    "question": "Чи ставлять діагноз у Direct?",
+    "scope": "consultation",
+    "source": "clinic.json",
+    "review_status": "pending_vet_review",
+    "allowed": "Лише організаційні факти клініки."
+  },
+  {
+    "id": "Q10",
+    "question": "Скільки коштує консультація?",
+    "scope": "price",
+    "source": "clinic.json",
+    "review_status": "pending_vet_review",
+    "allowed": "Лише організаційні факти клініки."
+  }
+]
